@@ -2,79 +2,25 @@
   "id": "./",
   "name": "Q-RESET",
   "short_name": "Q-RESET",
-  "description": "Персональный пульт управления вниманием",
+  "description": "Q-RESET — персональный цифровой пульт осознанной паузы",
   "lang": "ru",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#05030c",
-  "theme_color": "#05030c",
+  "background_color": "#04060f",
+  "theme_color": "#04060f",
   "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    {
-      "name": "Отрезать",
-      "short_name": "Отрезать",
-      "url": "./?ritual=cut",
-      "icons": [
-        {
-          "src": "icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Смыть",
-      "short_name": "Смыть",
-      "url": "./?ritual=wash",
-      "icons": [
-        {
-          "src": "icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Утилизировать",
-      "short_name": "Утилизировать",
-      "url": "./?ritual=dispose",
-      "icons": [
-        {
-          "src": "icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    },
-    {
-      "name": "Защитить",
-      "short_name": "Защитить",
-      "url": "./?ritual=protect",
-      "icons": [
-        {
-          "src": "icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
-    }
+    { "name": "Q-BLADE", "short_name": "Q-BLADE", "url": "./?ritual=blade", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Q-FLOW", "short_name": "Q-FLOW", "url": "./?ritual=flow", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Q-FIRE", "short_name": "Q-FIRE", "url": "./?ritual=fire", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Q-SHIELD", "short_name": "Q-SHIELD", "url": "./?ritual=shield", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Q-GOODWILL", "short_name": "Q-GOODWILL", "url": "./?ritual=goodwill", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ]
 }
