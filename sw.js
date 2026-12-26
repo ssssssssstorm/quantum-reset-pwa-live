@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = '657cb82e5a';
+const VERSION = '0496877c11';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-C5djB7f2.css",
-  "/quantum-reset-pwa-live/assets/index-Dt5LrAz5.js",
+  "/quantum-reset-pwa-live/assets/index-6L1hrwIp.css",
+  "/quantum-reset-pwa-live/assets/index-Bg3kLFdz.js",
   "/quantum-reset-pwa-live/audio/music/ambient_complete.m4a",
   "/quantum-reset-pwa-live/audio/music/ambient_home.m4a",
   "/quantum-reset-pwa-live/audio/sfx/complete.m4a",
@@ -28,7 +28,12 @@ const PRECACHE = [
   "/quantum-reset-pwa-live/icons/maskable-512.png",
   "/quantum-reset-pwa-live/index.html",
   "/quantum-reset-pwa-live/manifest.webmanifest",
-  "/quantum-reset-pwa-live/media/orb/quantum_orb.gif",
+  "/quantum-reset-pwa-live/media/cards/blade.webp",
+  "/quantum-reset-pwa-live/media/cards/fire.webp",
+  "/quantum-reset-pwa-live/media/cards/flow.webp",
+  "/quantum-reset-pwa-live/media/cards/goodwill.webp",
+  "/quantum-reset-pwa-live/media/cards/shield.webp",
+  "/quantum-reset-pwa-live/media/orb/quantum_orb_float.webp",
   "/quantum-reset-pwa-live/media/orb/splash-orb-poster.jpg",
   "/quantum-reset-pwa-live/media/orb/splash-orb.mp4",
   "/quantum-reset-pwa-live/videos/cut.mp4",
