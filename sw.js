@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = '02eed84d04';
+const VERSION = '8f1deb7337';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-B_qIdwor.js",
-  "/quantum-reset-pwa-live/assets/index-CZfMvw0t.css",
+  "/quantum-reset-pwa-live/assets/index-8CT06dya.js",
+  "/quantum-reset-pwa-live/assets/index-itx2xFjX.css",
   "/quantum-reset-pwa-live/audio/music/ambient_complete.m4a",
   "/quantum-reset-pwa-live/audio/music/ambient_home.m4a",
   "/quantum-reset-pwa-live/audio/sfx/complete.m4a",
@@ -44,8 +44,8 @@ const PRECACHE = [
   "/quantum-reset-pwa-live/media/cards/goodwill.webp",
   "/quantum-reset-pwa-live/media/cards/shield.mp4",
   "/quantum-reset-pwa-live/media/cards/shield.webp",
-  "/quantum-reset-pwa-live/media/splash-orb-v6.mp4",
-  "/quantum-reset-pwa-live/media/splash-orb-v6.webp",
+  "/quantum-reset-pwa-live/media/splash-orb-v9.mp4",
+  "/quantum-reset-pwa-live/media/splash-orb-v9.webp",
   "/quantum-reset-pwa-live/videos/cut.mp4",
   "/quantum-reset-pwa-live/videos/fire.mp4",
   "/quantum-reset-pwa-live/videos/flow.mp4",
