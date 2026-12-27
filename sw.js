@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = '12c418d7d9';
+const VERSION = 'e7490934f0';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-6L1hrwIp.css",
-  "/quantum-reset-pwa-live/assets/index-DteeBcH8.js",
+  "/quantum-reset-pwa-live/assets/index-B5gx6-_5.js",
+  "/quantum-reset-pwa-live/assets/index-roVk76F9.css",
   "/quantum-reset-pwa-live/audio/music/ambient_complete.m4a",
   "/quantum-reset-pwa-live/audio/music/ambient_home.m4a",
   "/quantum-reset-pwa-live/audio/sfx/complete.m4a",
@@ -19,8 +19,11 @@ const PRECACHE = [
   "/quantum-reset-pwa-live/audio/sfx/v2/shield.m4a",
   "/quantum-reset-pwa-live/brand/logo-mark.svg",
   "/quantum-reset-pwa-live/brand/logo.svg",
+  "/quantum-reset-pwa-live/fonts/cinzel.woff2",
   "/quantum-reset-pwa-live/fonts/exo2.woff2",
   "/quantum-reset-pwa-live/fonts/manrope.woff2",
+  "/quantum-reset-pwa-live/fonts/montserrat-cyrillic.woff2",
+  "/quantum-reset-pwa-live/fonts/montserrat-latin.woff2",
   "/quantum-reset-pwa-live/icons/apple-touch-icon.png",
   "/quantum-reset-pwa-live/icons/favicon-48.png",
   "/quantum-reset-pwa-live/icons/icon-192.png",
@@ -28,10 +31,15 @@ const PRECACHE = [
   "/quantum-reset-pwa-live/icons/maskable-512.png",
   "/quantum-reset-pwa-live/index.html",
   "/quantum-reset-pwa-live/manifest.webmanifest",
+  "/quantum-reset-pwa-live/media/cards/blade.mp4",
   "/quantum-reset-pwa-live/media/cards/blade.webp",
+  "/quantum-reset-pwa-live/media/cards/fire.mp4",
   "/quantum-reset-pwa-live/media/cards/fire.webp",
+  "/quantum-reset-pwa-live/media/cards/flow.mp4",
   "/quantum-reset-pwa-live/media/cards/flow.webp",
+  "/quantum-reset-pwa-live/media/cards/goodwill.mp4",
   "/quantum-reset-pwa-live/media/cards/goodwill.webp",
+  "/quantum-reset-pwa-live/media/cards/shield.mp4",
   "/quantum-reset-pwa-live/media/cards/shield.webp",
   "/quantum-reset-pwa-live/media/orb/quantum_orb_float.webp",
   "/quantum-reset-pwa-live/media/orb/splash-orb-poster.jpg",
