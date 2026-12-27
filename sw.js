@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = 'e7490934f0';
+const VERSION = 'c80db91980';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-B5gx6-_5.js",
-  "/quantum-reset-pwa-live/assets/index-roVk76F9.css",
+  "/quantum-reset-pwa-live/assets/index-D0r6HOWS.css",
+  "/quantum-reset-pwa-live/assets/index-O6rmUksy.js",
   "/quantum-reset-pwa-live/audio/music/ambient_complete.m4a",
   "/quantum-reset-pwa-live/audio/music/ambient_home.m4a",
   "/quantum-reset-pwa-live/audio/sfx/complete.m4a",
@@ -19,10 +19,11 @@ const PRECACHE = [
   "/quantum-reset-pwa-live/audio/sfx/v2/shield.m4a",
   "/quantum-reset-pwa-live/brand/logo-mark.svg",
   "/quantum-reset-pwa-live/brand/logo.svg",
-  "/quantum-reset-pwa-live/fonts/cinzel.woff2",
   "/quantum-reset-pwa-live/fonts/exo2.woff2",
   "/quantum-reset-pwa-live/fonts/manrope.woff2",
+  "/quantum-reset-pwa-live/fonts/montserrat-cyrillic-ext.woff2",
   "/quantum-reset-pwa-live/fonts/montserrat-cyrillic.woff2",
+  "/quantum-reset-pwa-live/fonts/montserrat-latin-ext.woff2",
   "/quantum-reset-pwa-live/fonts/montserrat-latin.woff2",
   "/quantum-reset-pwa-live/icons/apple-touch-icon.png",
   "/quantum-reset-pwa-live/icons/favicon-48.png",
