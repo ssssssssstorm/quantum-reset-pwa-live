@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = '2293437e28';
+const VERSION = 'c8cfe3182c';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-BzlxM6mO.js",
-  "/quantum-reset-pwa-live/assets/index-sveduakZ.css",
+  "/quantum-reset-pwa-live/assets/index-B3jU9PXV.css",
+  "/quantum-reset-pwa-live/assets/index-Dob5cA9R.js",
   "/quantum-reset-pwa-live/brand/logo-mark.svg",
   "/quantum-reset-pwa-live/brand/logo.svg",
   "/quantum-reset-pwa-live/fonts/exo2.woff2",
@@ -32,13 +32,10 @@ self.addEventListener('activate', (e) => {
     const keys = await caches.keys();
     const old = keys.filter((k) => k.startsWith('qreset-') && k !== CACHE);
     await Promise.all(old.map((k) => caches.delete(k)));
+    // v18: НЕ перезагружаем открытые вкладки (раньше здесь был c.navigate(c.url) — страница
+    // обновлялась прямо во время заставки). Навигация network-first, поэтому следующее открытие
+    // уже получает свежий index.html и свежие хэшированные JS/CSS.
     await self.clients.claim();
-    // Обновление поверх старой версии: старые страницы отданы старым SW из кэша (cache-first)
-    // и не умеют перезагружаться сами — перезагружаем открытые вкладки, чтобы они получили свежую сборку.
-    if (old.length) {
-      const cs = await self.clients.matchAll({ type: 'window' });
-      await Promise.all(cs.map((c) => c.navigate(c.url).catch(() => {})));
-    }
   })());
 });
 
