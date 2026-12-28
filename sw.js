@@ -1,10 +1,10 @@
 // Service Worker QUANTUM RESET — генерируется при сборке (vite.config.js), список файлов подставляется автоматически.
-const VERSION = 'b6c666152c';
+const VERSION = 'd28d45acfa';
 const CACHE = 'qreset-' + VERSION;
 const PRECACHE = [
   "/quantum-reset-pwa-live/",
-  "/quantum-reset-pwa-live/assets/index-DmFRSuIW.js",
-  "/quantum-reset-pwa-live/assets/index-LqXZvk24.css",
+  "/quantum-reset-pwa-live/assets/index-BR0tteM3.js",
+  "/quantum-reset-pwa-live/assets/index-ogss-mqB.css",
   "/quantum-reset-pwa-live/audio/music/ambient_complete.m4a",
   "/quantum-reset-pwa-live/audio/music/ambient_home.m4a",
   "/quantum-reset-pwa-live/audio/sfx/complete.m4a",
