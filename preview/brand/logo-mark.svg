@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Временный знак Q. Заменить на утверждённый логотип заказчика (тот же путь и имя файла). -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#fff6cf"/>
+      <stop offset="0.28" stop-color="#ffd36a"/>
+      <stop offset="0.55" stop-color="#e59a1e"/>
+      <stop offset="0.8" stop-color="#9c5a08"/>
+      <stop offset="1" stop-color="#ffcf6a"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#fff0b0" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2c2"/>
+      <stop offset="0.5" stop-color="#f0a92a"/>
+      <stop offset="1" stop-color="#8a4c05"/>
+    </linearGradient>
+  </defs>
+  <circle cx="240" cy="236" r="150" fill="none" stroke="url(#g)" stroke-width="62"/>
+  <circle cx="240" cy="236" r="150" fill="none" stroke="url(#h)" stroke-width="10" stroke-dasharray="330 612" transform="rotate(200 240 236)"/>
+  <circle cx="240" cy="236" r="181" fill="none" stroke="#fff3c4" stroke-opacity="0.55" stroke-width="3"/>
+  <circle cx="240" cy="236" r="119" fill="none" stroke="#5a3203" stroke-opacity="0.5" stroke-width="3"/>
+  <path d="M300 318 L352 290 L462 448 L414 470 Z" fill="url(#t)"/>
+  <path d="M352 290 L462 448" stroke="#fff6d6" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/>
+</svg>
